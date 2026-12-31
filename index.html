@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Resume Builder</h1>
+    <p>Fill in your details and see your resume instantly</p>
+    <a class="report-button"
+       href="Resume_Builder_Project_Report_25BIT155.pdf"
+       target="_blank" rel="noopener">
+       View Project Report
+    </a>
+  </header>
+
+  <main>
+    <form id="resumeForm" novalidate>
+      <label>Full Name *<input id="name"></label>
+      <label>Job Title<input id="title"></label>
+      <label>Email *<input id="email" type="email"></label>
+      <label>Phone *<input id="phone" maxlength="10"></label>
+      <label>Address<input id="address"></label>
+      <label>Career Objective<textarea id="objective"></textarea></label>
+      <label>Skills (separate with commas)<input id="skills"></label>
+      <label>Education (one per line)<textarea id="education"></textarea></label>
+      <label>Projects (one per line)<textarea id="projects"></textarea></label>
+      <label>Experience / Internship (one per line)<textarea id="experience"></textarea></label>
+      <label>Theme Colour<input id="color" type="color" value="#1f4e79"></label>
+      <p id="message" role="alert"></p>
+      <div class="buttons">
+        <button type="submit">Generate Resume</button>
+        <button type="button" id="printBtn">Download / Print PDF</button>
+        <button type="button" id="clearBtn">Clear</button>
+      </div>
+    </form>
+
+    <section id="preview">
+      <div class="head">
+        <h2 id="pName"></h2><h3 id="pTitle"></h3><p id="pContact"></p>
+      </div>
+      <div data-section="objective"><h4>Career Objective</h4><p id="pObjective"></p></div>
+      <div data-section="skills"><h4>Skills</h4><ul id="pSkills" class="chips"></ul></div>
+      <div data-section="education"><h4>Education</h4><ul id="pEducation"></ul></div>
+      <div data-section="projects"><h4>Projects</h4><ul id="pProjects"></ul></div>
+      <div data-section="experience"><h4>Experience / Internship</h4><ul id="pExperience"></ul></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
